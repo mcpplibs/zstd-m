@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/zstd) 中作为 `zstd` feature 统一维护（`import mcpplibs.mwrap.zstd;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # zstd
 
 > Zstandard——快速无损压缩库，以 C++23 模块提供。
