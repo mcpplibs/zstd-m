@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/zstd) as the `zstd` feature (`import mcpplibs.mwrap.zstd;`). This repository and its published packages stay as they are and get no new releases.
+
 # zstd
 
 > Zstandard, the fast lossless compression library, through C++23 modules.
